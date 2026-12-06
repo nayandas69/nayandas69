@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/u9XfHZN8K9">
+  <a href="https://discord.gg/vdrsfxbEky">
     <img src="https://img.shields.io/discord/1435329767149797461?label=Discord&logo=discord&logoColor=white&color=5865F2" />
   </a>
   <a href="https://github.com/nayandas69">
